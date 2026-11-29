@@ -1,0 +1,53 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Overview",
+      "transformation": {
+        "fields": [
+          "url",
+          "statusCode",
+          "seoScore",
+          "title",
+          "h1Count",
+          "wordCount",
+          "issues"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "url": {
+            "label": "URL",
+            "format": "link"
+          },
+          "statusCode": {
+            "label": "Status",
+            "format": "number"
+          },
+          "seoScore": {
+            "label": "SEO Score",
+            "format": "number"
+          },
+          "title": {
+            "label": "Title",
+            "format": "text"
+          },
+          "h1Count": {
+            "label": "H1s",
+            "format": "number"
+          },
+          "wordCount": {
+            "label": "Words",
+            "format": "number"
+          },
+          "issues": {
+            "label": "Issues",
+            "format": "array"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Website & Sitemap SEO Auditor Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "urls": {
+      "title": "URLs to Audit",
+      "type": "array",
+      "description": "List of webpage URLs to audit for SEO signals.",
+      "editor": "stringList",
+      "prefill": [
+        "https://example.com"
+      ]
+    },
+    "sitemapUrl": {
+      "title": "Sitemap XML URL",
+      "type": "string",
+      "description": "Optional XML sitemap URL to discover and audit pages automatically.",
+      "editor": "textfield"
+    },
+    "maxPages": {
+      "title": "Max Pages",
+      "type": "integer",
+      "description": "Maximum number of pages to audit (1 to 100).",
+      "default": 10,
+      "minimum": 1,
+      "maximum": 100
+    }
+  }
+}

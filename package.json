@@ -1,0 +1,14 @@
+{
+  "name": "website-seo-sitemap-audit-mcp",
+  "version": "1.0.0",
+  "description": "Bulk Website & Sitemap SEO Auditor MCP Actor (title, meta, H1, canonical, robots, score).",
+  "type": "module",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "node --test test/audit.test.js"
+  },
+  "dependencies": {
+    "apify": "^3.2.6"
+  }
+}

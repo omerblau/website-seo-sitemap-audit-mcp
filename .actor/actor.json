@@ -1,0 +1,13 @@
+{
+  "actorSpecification": 1,
+  "name": "website-seo-sitemap-audit-mcp",
+  "title": "Website & Sitemap SEO Auditor (Zero Proxy, MCP Ready)",
+  "description": "Audit websites or XML sitemaps for title, meta description, canonical, H1, OpenGraph, word count, and SEO issues.",
+  "version": "1.0",
+  "dockerfile": "../Dockerfile",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  }
+}
