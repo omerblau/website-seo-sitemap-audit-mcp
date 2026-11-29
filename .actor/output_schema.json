@@ -1,5 +1,11 @@
 {
-  "actorSpecification": 1,
-  "fields": {},
-  "template": "{{links.apiDefaultDatasetUrl}}/items"
+  "actorOutputSchemaVersion": 1,
+  "title": "SEO Audit Output",
+  "properties": {
+    "pages": {
+      "type": "string",
+      "title": "Audited Pages Dataset",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
 }
